@@ -1,5 +1,5 @@
-# desktop - 750
-- [castlevania](#castlevania) - 8
+# desktop - 763
+- [castlevania](#castlevania) - 10
 - [castlevania pixel](#castlevania-pixel) - 14
 - [cityscapes](#cityscapes) - 7
 - [cosmere](#cosmere) - 14
@@ -7,6 +7,7 @@
 - [dungeons_and_dragons](#dungeons-and-dragons) - 3
 - [forests](#forests) - 117
 - [halo](#halo) - 4
+- [hotel transylvania](#hotel-transylvania) - 11
 - [justin gerard](#justin-gerard) - 3
 - [kirby pixel](#kirby-pixel) - 2
 - [magic the gathering](#magic-the-gathering) - 10
@@ -43,13 +44,15 @@
 
 ## [castlevania](/desktop/castlevania/README.MD)
 <details open>
-<summary>8 files</summary>
+<summary>10 files</summary>
 <p>
 
+[![1024198.jpg](/.internals/thumbnails/desktop/castlevania/1024198.jpg "1024198.jpg")](/desktop/castlevania/1024198.jpg)
 [![446349.png](/.internals/thumbnails/desktop/castlevania/446349.png "446349.png")](/desktop/castlevania/446349.png)
 [![446389.jpg](/.internals/thumbnails/desktop/castlevania/446389.jpg "446389.jpg")](/desktop/castlevania/446389.jpg)
 [![castlevania_lords_of_shadows.jpg](/.internals/thumbnails/desktop/castlevania/castlevania_lords_of_shadows.jpg "castlevania_lords_of_shadows.jpg")](/desktop/castlevania/castlevania_lords_of_shadows.jpg)
 [![Dead by Daylight Dracula Wallpaper 01](/.internals/thumbnails/desktop/castlevania/Dead_by_Daylight_-_Dracula_Wallpaper_-_01.png "Dead by Daylight Dracula Wallpaper 01")](/desktop/castlevania/Dead_by_Daylight_-_Dracula_Wallpaper_-_01.png)
+[![Dracula%27s_Castle_-_Super_Smash_Bros._Ultimate_-_01.png](/.internals/thumbnails/desktop/castlevania/Dracula%27s_Castle_-_Super_Smash_Bros._Ultimate_-_01.png "Dracula%27s_Castle_-_Super_Smash_Bros._Ultimate_-_01.png")](/desktop/castlevania/Dracula%27s_Castle_-_Super_Smash_Bros._Ultimate_-_01.png)
 [![zz_castle_bloodstained_titlescreen.jpg](/.internals/thumbnails/desktop/castlevania/zz_castle_bloodstained_titlescreen.jpg "zz_castle_bloodstained_titlescreen.jpg")](/desktop/castlevania/zz_castle_bloodstained_titlescreen.jpg)
 [![zz_castle_dead-cells-castlevania_12-08-22.jpg](/.internals/thumbnails/desktop/castlevania/zz_castle_dead-cells-castlevania_12-08-22.jpg "zz_castle_dead-cells-castlevania_12-08-22.jpg")](/desktop/castlevania/zz_castle_dead-cells-castlevania_12-08-22.jpg)
 [![zz_castle_dracula's_castle_-_23.png](/.internals/thumbnails/desktop/castlevania/zz_castle_dracula's_castle_-_23.png "zz_castle_dracula's_castle_-_23.png")](/desktop/castlevania/zz_castle_dracula's_castle_-_23.png)
@@ -300,6 +303,28 @@ Era 2 Triptych by Marc Simonetti")](/desktop/cosmere/mistborn/00_cover_zz_era_2_
 [![8780916 2025 01 29 by Theadamtaylor](/.internals/thumbnails/desktop/halo/8780916_2025-01-29_by_theadamtaylor.jpg "8780916 2025 01 29 by Theadamtaylor")](/desktop/halo/8780916_2025-01-29_by_theadamtaylor.jpg)
 [![wp12639503-halo-4k-pc-wallpapers.png](/.internals/thumbnails/desktop/halo/wp12639503-halo-4k-pc-wallpapers.png "wp12639503-halo-4k-pc-wallpapers.png")](/desktop/halo/wp12639503-halo-4k-pc-wallpapers.png)
 [![wp7017665-halo-infinite-4k-wallpapers.png](/.internals/thumbnails/desktop/halo/wp7017665-halo-infinite-4k-wallpapers.png "wp7017665-halo-infinite-4k-wallpapers.png")](/desktop/halo/wp7017665-halo-infinite-4k-wallpapers.png)
+
+</p>
+</details>
+
+<a id="hotel-transylvania"></a>
+
+## [hotel transylvania](/desktop/hotel%20transylvania/README.MD)
+<details open>
+<summary>11 files</summary>
+<p>
+
+[![Hotel Transylvania_5304271_2019-07-02_001.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_001.jpg "Hotel Transylvania_5304271_2019-07-02_001.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_001.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_002.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_002.jpg "Hotel Transylvania_5304271_2019-07-02_002.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_002.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_003.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_003.jpg "Hotel Transylvania_5304271_2019-07-02_003.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_003.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_004.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_004.jpg "Hotel Transylvania_5304271_2019-07-02_004.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_004.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_005.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_005.jpg "Hotel Transylvania_5304271_2019-07-02_005.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_005.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_006.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_006.jpg "Hotel Transylvania_5304271_2019-07-02_006.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_006.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_007.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_007.jpg "Hotel Transylvania_5304271_2019-07-02_007.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_007.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_008.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_008.jpg "Hotel Transylvania_5304271_2019-07-02_008.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_008.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_009.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_009.jpg "Hotel Transylvania_5304271_2019-07-02_009.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_009.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_010.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_010.jpg "Hotel Transylvania_5304271_2019-07-02_010.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_010.jpg)
+[![Hotel Transylvania_5304271_2019-07-02_011.jpg](/.internals/thumbnails/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_011.jpg "Hotel Transylvania_5304271_2019-07-02_011.jpg")](/desktop/hotel%20transylvania/neil%20ross/Hotel%20Transylvania_5304271_2019-07-02_011.jpg)
 
 </p>
 </details>
