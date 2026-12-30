@@ -1,6 +1,6 @@
-# mobile - 2,417
+# mobile - 2,421
 - [batman](#batman) - 6
-- [castlevania](#castlevania) - 149
+- [castlevania](#castlevania) - 153
 - [cj cherryh](#cj-cherryh) - 3
 - [cosmere](#cosmere) - 165
 - [craftpix](#craftpix) - 3
@@ -70,7 +70,7 @@
 
 ## [castlevania](/mobile/castlevania/README.MD)
 <details open>
-<summary>149 files</summary>
+<summary>153 files</summary>
 <p>
 
 [![09-castlevania.jpg](/.internals/thumbnails/mobile/castlevania/ayami%20kojima/castlevania/09-castlevania.jpg "09-castlevania.jpg")](/mobile/castlevania/ayami%20kojima/castlevania/09-castlevania.jpg)
@@ -130,6 +130,7 @@
 [![21 - RIvjANK.jpg](/.internals/thumbnails/mobile/castlevania/misc/21%20-%20RIvjANK.jpg "21 - RIvjANK.jpg")](/mobile/castlevania/misc/21%20-%20RIvjANK.jpg)
 [![496684.jpg](/.internals/thumbnails/mobile/castlevania/misc/496684.jpg "496684.jpg")](/mobile/castlevania/misc/496684.jpg)
 [![69297.jpg](/.internals/thumbnails/mobile/castlevania/misc/69297.jpg "69297.jpg")](/mobile/castlevania/misc/69297.jpg)
+[![a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png](/.internals/thumbnails/mobile/castlevania/misc/a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png "a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png")](/mobile/castlevania/misc/a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png)
 [![Agreus Concept Art by Jorge Benedito](/.internals/thumbnails/mobile/castlevania/misc/Agreus%20Concept%20Art%20by%20jorge-benedito.jpg "Agreus Concept Art by Jorge Benedito")](/mobile/castlevania/misc/Agreus%20Concept%20Art%20by%20jorge-benedito.jpg)
 [![Alucard by Essijuulia](/.internals/thumbnails/mobile/castlevania/misc/Alucard%20by%20essijuulia.jpg "Alucard by Essijuulia")](/mobile/castlevania/misc/Alucard%20by%20essijuulia.jpg)
 [![Alucard by Fishyu7](/.internals/thumbnails/mobile/castlevania/misc/alucard%20by%20fishyu7.jpg "Alucard by Fishyu7")](/mobile/castlevania/misc/alucard%20by%20fishyu7.jpg)
@@ -140,10 +141,10 @@
 [![Alucard Castlevania and 1 More Drawn by Ngop Cdf4f72dba0421f8596b72653e518405](/.internals/thumbnails/mobile/castlevania/misc/alucard_castlevania_and_1_more_drawn_by_ngop__cdf4f72dba0421f8596b72653e518405.jpg "Alucard Castlevania and 1 More Drawn by Ngop Cdf4f72dba0421f8596b72653e518405")](/mobile/castlevania/misc/alucard_castlevania_and_1_more_drawn_by_ngop__cdf4f72dba0421f8596b72653e518405.jpg)
 [![Alucard Castlevania and 1 More Drawn by Nigelgraz 4518ac23f2839609ba33642dc0579f1f](/.internals/thumbnails/mobile/castlevania/misc/alucard_castlevania_and_1_more_drawn_by_nigelgraz__4518ac23f2839609ba33642dc0579f1f.jpg "Alucard Castlevania and 1 More Drawn by Nigelgraz 4518ac23f2839609ba33642dc0579f1f")](/mobile/castlevania/misc/alucard_castlevania_and_1_more_drawn_by_nigelgraz__4518ac23f2839609ba33642dc0579f1f.jpg)
 [![Alucard Castlevania and 1 More Drawn by Nigelgraz 69e0aeacbd21aa926397336178e1c040](/.internals/thumbnails/mobile/castlevania/misc/alucard_castlevania_and_1_more_drawn_by_nigelgraz__69e0aeacbd21aa926397336178e1c040.jpg "Alucard Castlevania and 1 More Drawn by Nigelgraz 69e0aeacbd21aa926397336178e1c040")](/mobile/castlevania/misc/alucard_castlevania_and_1_more_drawn_by_nigelgraz__69e0aeacbd21aa926397336178e1c040.jpg)
-[![Alucard  Castlevania  Arikado Genya 11821255 2026 07 19 by Soan9 None](/.internals/thumbnails/mobile/castlevania/misc/alucard__castlevania_%20arikado_genya_11821255_2026-07-19_by_soan9_None.jpg "Alucard  Castlevania  Arikado Genya 11821255 2026 07 19 by Soan9 None")](/mobile/castlevania/misc/alucard__castlevania_%20arikado_genya_11821255_2026-07-19_by_soan9_None.jpg)
+[![Alucard Castlevania Arikado Genya 11821255 2026 07 19 by Soan9 None](/.internals/thumbnails/mobile/castlevania/misc/alucard__castlevania_%20arikado_genya_11821255_2026-07-19_by_soan9_None.jpg "Alucard Castlevania Arikado Genya 11821255 2026 07 19 by Soan9 None")](/mobile/castlevania/misc/alucard__castlevania_%20arikado_genya_11821255_2026-07-19_by_soan9_None.jpg)
 [![Alucard Castlevania Arikado Genya Soma Cruz 852849 2011 02 13 by Guutara](/.internals/thumbnails/mobile/castlevania/misc/alucard__castlevania_%20arikado_genya%20soma_cruz_852849_2011-02-13_by_guutara.jpg "Alucard Castlevania Arikado Genya Soma Cruz 852849 2011 02 13 by Guutara")](/mobile/castlevania/misc/alucard__castlevania_%20arikado_genya%20soma_cruz_852849_2011-02-13_by_guutara.jpg)
-[![Alucard  Castlevania  Rose Belmont 12417811 2026 10 20 by Jjongdduck None](/.internals/thumbnails/mobile/castlevania/misc/alucard__castlevania_%20rose_belmont_12417811_2026-10-20_by_jjongdduck_None.jpg "Alucard  Castlevania  Rose Belmont 12417811 2026 10 20 by Jjongdduck None")](/mobile/castlevania/misc/alucard__castlevania_%20rose_belmont_12417811_2026-10-20_by_jjongdduck_None.jpg)
-[![Alucard  Castlevania  Sypha Belnades Trevor C](/.internals/thumbnails/mobile/castlevania/misc/alucard__castlevania_%20sypha_belnades%20trevor_c._belmont_11638061_2026-06-21_by_kt__kloysius__None.jpg "Alucard  Castlevania  Sypha Belnades Trevor C")](/mobile/castlevania/misc/alucard__castlevania_%20sypha_belnades%20trevor_c._belmont_11638061_2026-06-21_by_kt__kloysius__None.jpg)
+[![Alucard Castlevania Rose Belmont 12417811 2026 10 20 by Jjongdduck None](/.internals/thumbnails/mobile/castlevania/misc/alucard__castlevania_%20rose_belmont_12417811_2026-10-20_by_jjongdduck_None.jpg "Alucard Castlevania Rose Belmont 12417811 2026 10 20 by Jjongdduck None")](/mobile/castlevania/misc/alucard__castlevania_%20rose_belmont_12417811_2026-10-20_by_jjongdduck_None.jpg)
+[![Alucard Castlevania Sypha Belnades Trevor C](/.internals/thumbnails/mobile/castlevania/misc/alucard__castlevania_%20sypha_belnades%20trevor_c._belmont_11638061_2026-06-21_by_kt__kloysius__None.jpg "Alucard Castlevania Sypha Belnades Trevor C")](/mobile/castlevania/misc/alucard__castlevania_%20sypha_belnades%20trevor_c._belmont_11638061_2026-06-21_by_kt__kloysius__None.jpg)
 [![Alucard Dhampir Prince by Nina Matsumoto](/.internals/thumbnails/mobile/castlevania/misc/alucard_dhampir_prince_by_nina_matsumoto.png "Alucard Dhampir Prince by Nina Matsumoto")](/mobile/castlevania/misc/alucard_dhampir_prince_by_nina_matsumoto.png)
 [![An Rf Art Nouveau Alucard by Ranefea](/.internals/thumbnails/mobile/castlevania/misc/an_rf_art_nouveau_alucard_by_ranefea.jpg "An Rf Art Nouveau Alucard by Ranefea")](/mobile/castlevania/misc/an_rf_art_nouveau_alucard_by_ranefea.jpg)
 [![ASVpzIy.jpeg](/.internals/thumbnails/mobile/castlevania/misc/ASVpzIy.jpeg "ASVpzIy.jpeg")](/mobile/castlevania/misc/ASVpzIy.jpeg)
@@ -162,10 +163,12 @@
 [![Dracula by Katie Silva](/.internals/thumbnails/mobile/castlevania/misc/Dracula_by_katie_silva.jpg "Dracula by Katie Silva")](/mobile/castlevania/misc/Dracula_by_katie_silva.jpg)
 [![Dracula by Naranbaatar Ganbold](/.internals/thumbnails/mobile/castlevania/misc/dracula%20by%20naranbaatar-ganbold.jpg "Dracula by Naranbaatar Ganbold")](/mobile/castlevania/misc/dracula%20by%20naranbaatar-ganbold.jpg)
 [![Dracula Castlevania and 1 More Drawn by Amber Goodhart 87d8b78dcf2c98cab8aed36920917e5b](/.internals/thumbnails/mobile/castlevania/misc/dracula_castlevania_and_1_more_drawn_by_amber_goodhart__87d8b78dcf2c98cab8aed36920917e5b.jpg "Dracula Castlevania and 1 More Drawn by Amber Goodhart 87d8b78dcf2c98cab8aed36920917e5b")](/mobile/castlevania/misc/dracula_castlevania_and_1_more_drawn_by_amber_goodhart__87d8b78dcf2c98cab8aed36920917e5b.jpg)
-[![Dracula  Castlevania  Lisa Tepes 11468386 2026 05 27 by Danieljoyniel None](/.internals/thumbnails/mobile/castlevania/misc/dracula__castlevania_%20lisa_tepes_11468386_2026-05-27_by_danieljoyniel_None.jpg "Dracula  Castlevania  Lisa Tepes 11468386 2026 05 27 by Danieljoyniel None")](/mobile/castlevania/misc/dracula__castlevania_%20lisa_tepes_11468386_2026-05-27_by_danieljoyniel_None.jpg)
+[![Dracula Castlevania Lisa Tepes 11468386 2026 05 27 by Danieljoyniel None](/.internals/thumbnails/mobile/castlevania/misc/dracula__castlevania_%20lisa_tepes_11468386_2026-05-27_by_danieljoyniel_None.jpg "Dracula Castlevania Lisa Tepes 11468386 2026 05 27 by Danieljoyniel None")](/mobile/castlevania/misc/dracula__castlevania_%20lisa_tepes_11468386_2026-05-27_by_danieljoyniel_None.jpg)
 [![Dracula Crimson Eclipse by Ian Wilding](/.internals/thumbnails/mobile/castlevania/misc/dracula_crimson_eclipse_by_ian_wilding.png "Dracula Crimson Eclipse by Ian Wilding")](/mobile/castlevania/misc/dracula_crimson_eclipse_by_ian_wilding.png)
 [![dracula_order_of_ecclesia.jpg](/.internals/thumbnails/mobile/castlevania/misc/dracula_order_of_ecclesia.jpg "dracula_order_of_ecclesia.jpg")](/mobile/castlevania/misc/dracula_order_of_ecclesia.jpg)
 [![ESRnAXvU0AIU6M0.jpeg](/.internals/thumbnails/mobile/castlevania/misc/ESRnAXvU0AIU6M0.jpeg "ESRnAXvU0AIU6M0.jpeg")](/mobile/castlevania/misc/ESRnAXvU0AIU6M0.jpeg)
+[![File Joan Pc](/.internals/thumbnails/mobile/castlevania/misc/File_Joan%20pc.png_None_2026-09-29_by_None_001.png "File Joan Pc")](/mobile/castlevania/misc/File_Joan%20pc.png_None_2026-09-29_by_None_001.png)
+[![File Portrait Rose](/.internals/thumbnails/mobile/castlevania/misc/File_Portrait%20Rose.png_None_2026-10-29_by_None_001.png "File Portrait Rose")](/mobile/castlevania/misc/File_Portrait%20Rose.png_None_2026-10-29_by_None_001.png)
 [![FXyejMUUcAAxjjz_no_bg.png](/.internals/thumbnails/mobile/castlevania/misc/FXyejMUUcAAxjjz_no_bg.png "FXyejMUUcAAxjjz_no_bg.png")](/mobile/castlevania/misc/FXyejMUUcAAxjjz_no_bg.png)
 [![Gabriel by Jose Luis Vaello Bertol](/.internals/thumbnails/mobile/castlevania/misc/gabriel-by-jose-luis-vaello-bertol.jpg "Gabriel by Jose Luis Vaello Bertol")](/mobile/castlevania/misc/gabriel-by-jose-luis-vaello-bertol.jpg)
 [![Isaac and Friend by Katie Silva](/.internals/thumbnails/mobile/castlevania/misc/Isaac%20and%20Friend%20by%20Katie%20Silva.jpg "Isaac and Friend by Katie Silva")](/mobile/castlevania/misc/Isaac%20and%20Friend%20by%20Katie%20Silva.jpg)
@@ -185,6 +188,7 @@
 [![The Devil Forgemaster by Al Santos](/.internals/thumbnails/mobile/castlevania/misc/The%20Devil%20Forgemaster%20by%20Al%20Santos.jpg "The Devil Forgemaster by Al Santos")](/mobile/castlevania/misc/The%20Devil%20Forgemaster%20by%20Al%20Santos.jpg)
 [![wp4374297-bloodstained-ritual-of-the-night-wallpapers.png](/.internals/thumbnails/mobile/castlevania/misc/wp4374297-bloodstained-ritual-of-the-night-wallpapers.png "wp4374297-bloodstained-ritual-of-the-night-wallpapers.png")](/mobile/castlevania/misc/wp4374297-bloodstained-ritual-of-the-night-wallpapers.png)
 [![wp4374356-bloodstained-ritual-of-the-night-wallpapers.jpg](/.internals/thumbnails/mobile/castlevania/misc/wp4374356-bloodstained-ritual-of-the-night-wallpapers.jpg "wp4374356-bloodstained-ritual-of-the-night-wallpapers.jpg")](/mobile/castlevania/misc/wp4374356-bloodstained-ritual-of-the-night-wallpapers.jpg)
+[![1m70yttwzzvh1.jpeg](/.internals/thumbnails/mobile/castlevania/zz%20castle/1m70yttwzzvh1.jpeg "1m70yttwzzvh1.jpeg")](/mobile/castlevania/zz%20castle/1m70yttwzzvh1.jpeg)
 [![anime_02.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime_02.jpg "anime_02.jpg")](/mobile/castlevania/zz%20castle/anime_02.jpg)
 [![anime_03.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime_03.jpg "anime_03.jpg")](/mobile/castlevania/zz%20castle/anime_03.jpg)
 [![anime.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime.jpg "anime.jpg")](/mobile/castlevania/zz%20castle/anime.jpg)

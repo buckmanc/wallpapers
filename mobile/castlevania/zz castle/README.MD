@@ -1,12 +1,13 @@
-# castle - 17
+# castle - 18
 
 <a id=""></a>
 
 ## [](/README.MD)
 <details open>
-<summary>17 files</summary>
+<summary>18 files</summary>
 <p>
 
+[![1m70yttwzzvh1.jpeg](/.internals/thumbnails/mobile/castlevania/zz%20castle/1m70yttwzzvh1.jpeg "1m70yttwzzvh1.jpeg")](/mobile/castlevania/zz%20castle/1m70yttwzzvh1.jpeg)
 [![anime_02.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime_02.jpg "anime_02.jpg")](/mobile/castlevania/zz%20castle/anime_02.jpg)
 [![anime_03.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime_03.jpg "anime_03.jpg")](/mobile/castlevania/zz%20castle/anime_03.jpg)
 [![anime.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime.jpg "anime.jpg")](/mobile/castlevania/zz%20castle/anime.jpg)

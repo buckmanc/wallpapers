@@ -1,7 +1,7 @@
-# castlevania - 149
+# castlevania - 153
 - [ayami kojima](#ayami-kojima) - 48
-- [misc](#misc) - 64
-- [castle](#castle) - 17
+- [misc](#misc) - 67
+- [castle](#castle) - 18
 - [pixel](#pixel) - 20
 
 <a id="ayami-kojima"></a>
@@ -67,7 +67,7 @@
 
 ## [misc](/mobile/castlevania/misc/README.MD)
 <details open>
-<summary>64 files</summary>
+<summary>67 files</summary>
 <p>
 
 [![14 - pdydhcq.jpg](/.internals/thumbnails/mobile/castlevania/misc/14%20-%20pdydhcq.jpg "14 - pdydhcq.jpg")](/mobile/castlevania/misc/14%20-%20pdydhcq.jpg)
@@ -79,6 +79,7 @@
 [![21 - RIvjANK.jpg](/.internals/thumbnails/mobile/castlevania/misc/21%20-%20RIvjANK.jpg "21 - RIvjANK.jpg")](/mobile/castlevania/misc/21%20-%20RIvjANK.jpg)
 [![496684.jpg](/.internals/thumbnails/mobile/castlevania/misc/496684.jpg "496684.jpg")](/mobile/castlevania/misc/496684.jpg)
 [![69297.jpg](/.internals/thumbnails/mobile/castlevania/misc/69297.jpg "69297.jpg")](/mobile/castlevania/misc/69297.jpg)
+[![a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png](/.internals/thumbnails/mobile/castlevania/misc/a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png "a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png")](/mobile/castlevania/misc/a976c6eb-5c2c-4dc6-9de9-673e3f5fe5d4.png)
 [![Agreus Concept Art by Jorge Benedito](/.internals/thumbnails/mobile/castlevania/misc/Agreus%20Concept%20Art%20by%20jorge-benedito.jpg "Agreus Concept Art by Jorge Benedito")](/mobile/castlevania/misc/Agreus%20Concept%20Art%20by%20jorge-benedito.jpg)
 [![Alucard by Essijuulia](/.internals/thumbnails/mobile/castlevania/misc/Alucard%20by%20essijuulia.jpg "Alucard by Essijuulia")](/mobile/castlevania/misc/Alucard%20by%20essijuulia.jpg)
 [![Alucard by Fishyu7](/.internals/thumbnails/mobile/castlevania/misc/alucard%20by%20fishyu7.jpg "Alucard by Fishyu7")](/mobile/castlevania/misc/alucard%20by%20fishyu7.jpg)
@@ -115,6 +116,8 @@
 [![Dracula Crimson Eclipse by Ian Wilding](/.internals/thumbnails/mobile/castlevania/misc/dracula_crimson_eclipse_by_ian_wilding.png "Dracula Crimson Eclipse by Ian Wilding")](/mobile/castlevania/misc/dracula_crimson_eclipse_by_ian_wilding.png)
 [![dracula_order_of_ecclesia.jpg](/.internals/thumbnails/mobile/castlevania/misc/dracula_order_of_ecclesia.jpg "dracula_order_of_ecclesia.jpg")](/mobile/castlevania/misc/dracula_order_of_ecclesia.jpg)
 [![ESRnAXvU0AIU6M0.jpeg](/.internals/thumbnails/mobile/castlevania/misc/ESRnAXvU0AIU6M0.jpeg "ESRnAXvU0AIU6M0.jpeg")](/mobile/castlevania/misc/ESRnAXvU0AIU6M0.jpeg)
+[![File Joan Pc](/.internals/thumbnails/mobile/castlevania/misc/File_Joan%20pc.png_None_2026-09-29_by_None_001.png "File Joan Pc")](/mobile/castlevania/misc/File_Joan%20pc.png_None_2026-09-29_by_None_001.png)
+[![File Portrait Rose](/.internals/thumbnails/mobile/castlevania/misc/File_Portrait%20Rose.png_None_2026-10-29_by_None_001.png "File Portrait Rose")](/mobile/castlevania/misc/File_Portrait%20Rose.png_None_2026-10-29_by_None_001.png)
 [![FXyejMUUcAAxjjz_no_bg.png](/.internals/thumbnails/mobile/castlevania/misc/FXyejMUUcAAxjjz_no_bg.png "FXyejMUUcAAxjjz_no_bg.png")](/mobile/castlevania/misc/FXyejMUUcAAxjjz_no_bg.png)
 [![Gabriel by Jose Luis Vaello Bertol](/.internals/thumbnails/mobile/castlevania/misc/gabriel-by-jose-luis-vaello-bertol.jpg "Gabriel by Jose Luis Vaello Bertol")](/mobile/castlevania/misc/gabriel-by-jose-luis-vaello-bertol.jpg)
 [![Isaac and Friend by Katie Silva](/.internals/thumbnails/mobile/castlevania/misc/Isaac%20and%20Friend%20by%20Katie%20Silva.jpg "Isaac and Friend by Katie Silva")](/mobile/castlevania/misc/Isaac%20and%20Friend%20by%20Katie%20Silva.jpg)
@@ -142,9 +145,10 @@
 
 ## [castle](/mobile/castlevania/zz%20castle/README.MD)
 <details open>
-<summary>17 files</summary>
+<summary>18 files</summary>
 <p>
 
+[![1m70yttwzzvh1.jpeg](/.internals/thumbnails/mobile/castlevania/zz%20castle/1m70yttwzzvh1.jpeg "1m70yttwzzvh1.jpeg")](/mobile/castlevania/zz%20castle/1m70yttwzzvh1.jpeg)
 [![anime_02.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime_02.jpg "anime_02.jpg")](/mobile/castlevania/zz%20castle/anime_02.jpg)
 [![anime_03.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime_03.jpg "anime_03.jpg")](/mobile/castlevania/zz%20castle/anime_03.jpg)
 [![anime.jpg](/.internals/thumbnails/mobile/castlevania/zz%20castle/anime.jpg "anime.jpg")](/mobile/castlevania/zz%20castle/anime.jpg)

@@ -4,14 +4,14 @@ make sure you're editing the template, doofus
 
 ![banner1](.internals/banners/banner1.png)
 
-# 3,959 Wallpapers
+# 3,963 Wallpapers
 
 A simple repo to house my wallpapers for ease of use and automation.
 
 ![banner2](.internals/banners/banner2.png)
 
 # Table of Contents
-- [mobile](/mobile/README.MD) - 2,417
+- [mobile](/mobile/README.MD) - 2,421
 - [desktop](/desktop/README.MD) - 763
 - [terminal](/terminal/README.MD) - 528
 - [floaters](/floaters/README.MD) - 251

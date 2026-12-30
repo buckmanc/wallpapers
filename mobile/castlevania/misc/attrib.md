@@ -40,3 +40,5 @@ alucard__castlevania_ sypha_belnades trevor_c._belmont_11638061_2026-06-21_by_kt
 dracula__castlevania_ lisa_tepes_11468386_2026-05-27_by_danieljoyniel_None.jpg Dracula  Castlevania  Lisa Tepes 11468386 2026 05 27 by Danieljoyniel None
 rose_belmont_12454099_2026-10-26_by_useless_elf_None.jpg Rose Belmont 12454099 2026 10 26 by Useless Elf None
 rose_belmont trevor_c._belmont_12394446_2026-10-17_by_kuroi_susumu_None.jpg Rose Belmont Trevor C
+File_Joan pc.png_None_2026-09-29_by_None_001.png File Joan Pc
+File_Portrait Rose.png_None_2026-10-29_by_None_001.png File Portrait Rose
